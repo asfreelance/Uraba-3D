@@ -1,0 +1,15 @@
+# Roadmap
+- [x] Tienda Urabá 3D: inicio con impresora 3D animada, catálogo, producto, carrito con envío nacional, cotización, Foto a 3D, COP/USD, día/noche
+- [x] Reseñas, garantías, más interacciones y carrito con datos de envío completos, cupón, privacidad y pago por Nequi
+- [ ] Poner el número de Nequi en la confirmación del pedido (espera el número del dueño)
+- [ ] Cambiar las reseñas de ejemplo por reseñas reales de clientes (espera datos del dueño)
+- [ ] Reemplazar productos, precios, tarifas de envío y tasa del dólar de ejemplo por los reales (espera datos del dueño)
+- [ ] Avisos por correo al dueño cuando llega un pedido o cotización (requiere un dominio de correo verificado)
+- [x] Inicio ampliado: calculadora de precio, materiales y colores, galería de trabajos y para quién imprimimos
+- [ ] Cambiar las tarifas de la calculadora, los materiales y las historias de la galería de ejemplo por los reales (espera datos del dueño)
+- [ ] Animaciones al estilo de urafit.co repartidas por la web
+- [ ] Sección «Cómo funciona» con los 4 pasos del dueño
+- [ ] Modelos 3D de referencia: logo, helado, celular, bigote y pino
+- [ ] Botón flotante de carrito encima del de WhatsApp cuando hay productos
+- [ ] Mejorar la página Foto a 3D
+- [ ] Carrito: botón «Detalles del pedido» con colores, dimensiones, cantidades, archivos STL/OBJ e imágenes de referencia
